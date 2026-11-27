@@ -7,7 +7,7 @@
 sensitivity analysis or questionnaire]</small>
 
 ## SUMMARY
-The following report will explore the choice between 2 alternative projects for
+The following report will explore the choice between 2 alternative hypothetical projects for
 the construction and implementation of a renewable energy plant in a mountainous
 area located in central/southern Italy.
 
@@ -30,6 +30,8 @@ getting the most benefits, and possible costs and side effects from it.
 Tourists, environmental protection agencies, people who work/find themselves
 nearby the energy implants regularly and could have an interest in
 their onstruction or who may oppose it.
+
+BLABLABLATEST
 
 ## The Onshore Wind Farm:
 Wind farms transform kinetic energy from the wind into mechanical energy, a
